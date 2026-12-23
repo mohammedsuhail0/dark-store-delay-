@@ -643,16 +643,13 @@ def main() -> None:
             st.success("All delivered orders in this view arrived on time.")
             return
 
-        causes = ["All causes"] + sorted(late_df["main_cause"].unique().tolist())
-        picked_cause = st.selectbox("Filter by main delay cause", causes, index=0)
-        shown = late_df if picked_cause == "All causes" else late_df[late_df["main_cause"] == picked_cause]
-        shown = shown.sort_values("total_min", ascending=False).copy()
+        shown = late_df.sort_values("total_min", ascending=False).copy()
 
         notes_map = st.session_state["manager_notes"]
         display_late = shown[[
             "order_id", "store_area", "time_slot", "category",
             "pick_min", "pack_min", "wait_min", "road_min",
-            "total_min", "delay_by_min", "main_cause",
+            "total_min", "delay_by_min",
         ]].rename(columns={
             "order_id": "Order",
             "store_area": "Area",
@@ -664,7 +661,6 @@ def main() -> None:
             "road_min": "Road (m)",
             "total_min": "Total (m)",
             "delay_by_min": "Late by (m)",
-            "main_cause": "Main cause",
         }).reset_index(drop=True)
         display_late["Your action / note"] = display_late["Order"].astype(str).map(lambda oid: notes_map.get(oid, ""))
 

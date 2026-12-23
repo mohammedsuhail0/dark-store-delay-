@@ -279,7 +279,12 @@ def build_excel_report(
     # ------------------------------------------------------------------
     # TAB 3: Late Orders Only
     # ------------------------------------------------------------------
-    late_df = all_cols[all_cols["Status"] == "Late"].sort_values("Total (m)", ascending=False).reset_index(drop=True)
+    late_df = (
+        all_cols[all_cols["Status"] == "Late"]
+        .drop(columns=["Main Delay Cause"])
+        .sort_values("Total (m)", ascending=False)
+        .reset_index(drop=True)
+    )
     ws_late = wb.create_sheet("Late Orders Only")
     _write_table_sheet(ws_late, late_df, status_col="Status", goal_pct=goal_pct)
 
