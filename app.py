@@ -644,8 +644,27 @@ def main() -> None:
             return
 
         shown = late_df.sort_values("total_min", ascending=False).copy()
-
         notes_map = st.session_state["manager_notes"]
+
+        # Quick bulk-apply bar so managers don't type the same fix 17 times
+        b_col1, b_col2 = st.columns([3.4, 1.0], vertical_alignment="bottom")
+        with b_col1:
+            bulk_note = st.text_input(
+                "Apply same note to all shown rows",
+                placeholder="e.g. Add extra packer (3–10 PM)",
+                key="bulk_note_input",
+            )
+        with b_col2:
+            if st.button("Apply to all", width="stretch"):
+                clean_bulk = bulk_note.strip()
+                if clean_bulk:
+                    for oid in shown["order_id"].astype(str):
+                        notes_map[oid] = clean_bulk
+                    st.session_state["manager_notes"] = notes_map
+                    # Force data_editor to refresh with the updated notes
+                    st.session_state.pop("late_orders_editor", None)
+                    st.rerun()
+
         display_late = shown[[
             "order_id", "store_area", "time_slot", "category",
             "pick_min", "pack_min", "wait_min", "road_min",
@@ -669,7 +688,7 @@ def main() -> None:
             display_late,
             width="stretch",
             hide_index=True,
-            height=520,
+            height=470,
             disabled=read_only_cols,
             column_config={
                 "Your action / note": st.column_config.TextColumn(
