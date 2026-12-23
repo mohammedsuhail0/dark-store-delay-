@@ -98,13 +98,14 @@ st.markdown(
         font-weight: 700;
         color: #14181F;
         letter-spacing: -0.02em;
-        margin: 0;
-        line-height: 1.2;
+        margin: 0 0 0.25rem 0;
+        line-height: 1.3;
     }
     .sb-sub {
         font-size: 0.78rem;
         color: #525B68;
-        margin: 0.15rem 0 0.9rem 0;
+        margin: 0 0 0.9rem 0;
+        line-height: 1.35;
     }
     .sb-label {
         font-size: 0.76rem;
@@ -322,6 +323,7 @@ def main() -> None:
     st.session_state.setdefault("data_mode", "Hyderabad sample data")
     st.session_state.setdefault("target_minutes", 10)
     st.session_state.setdefault("goal_pct", 80)
+    st.session_state.setdefault("manager_notes", {})
 
     # ---- SIDEBAR: Navigation + Global Filters + Report Download ----
     with st.sidebar:
@@ -420,7 +422,12 @@ def main() -> None:
                 st.caption("Changes update Overview, tables, and the Excel report right away.")
 
         if not filtered_df.empty:
-            xb = build_excel_report(filtered_df, target_minutes=float(st.session_state["target_minutes"]), goal_pct=float(st.session_state["goal_pct"]))
+            xb = build_excel_report(
+                filtered_df,
+                target_minutes=float(st.session_state["target_minutes"]),
+                goal_pct=float(st.session_state["goal_pct"]),
+                manager_notes=st.session_state["manager_notes"],
+            )
             download_slot.download_button(
                 label="Download Excel report",
                 data=xb,
@@ -444,7 +451,12 @@ def main() -> None:
     late_df = filtered_df[filtered_df["sla_result"] == "Late"]
 
     # Always wire the sidebar Excel download button to the active filtered view
-    excel_bytes = build_excel_report(filtered_df, target_minutes=float(target_minutes), goal_pct=float(goal_pct))
+    excel_bytes = build_excel_report(
+        filtered_df,
+        target_minutes=float(target_minutes),
+        goal_pct=float(goal_pct),
+        manager_notes=st.session_state["manager_notes"],
+    )
     download_slot.download_button(
         label="Download Excel report",
         data=excel_bytes,
@@ -557,14 +569,13 @@ def main() -> None:
                 fig_area.add_hline(y=goal_pct, line_dash="dot", line_color=INK_MUTED, line_width=1.2)
                 fig_area.add_annotation(
                     xref="paper",
-                    x=1.0,
-                    y=goal_pct + 4,
-                    text=f"{goal_pct}% goal",
+                    x=0.0,
+                    y=1.08,
+                    yref="paper",
+                    text=f"Dotted line: {goal_pct}% goal",
                     showarrow=False,
-                    xanchor="right",
-                    yanchor="bottom",
+                    xanchor="left",
                     font=dict(size=9.5, color=INK_MUTED),
-                    bgcolor="rgba(255,255,255,0.85)",
                 )
                 style_figure(fig_area, height=188)
                 fig_area.update_yaxes(range=[0, 118], ticksuffix="%", title_text="")
@@ -626,7 +637,7 @@ def main() -> None:
     # ---- PAGE 2: LATE ORDERS ----
     elif page == "Late orders":
         st.markdown('<h1 class="page-title">Late orders</h1>', unsafe_allow_html=True)
-        st.markdown(f'<p class="page-sub">{summary["late_orders"]} orders exceeded {target_minutes} min. Sorted slowest-first with recommended action.</p>', unsafe_allow_html=True)
+        st.markdown(f'<p class="page-sub">{summary["late_orders"]} orders exceeded {target_minutes} min. Type your own fix in the last column — saved into the Excel report.</p>', unsafe_allow_html=True)
 
         if late_df.empty:
             st.success("All delivered orders in this view arrived on time.")
@@ -635,12 +646,13 @@ def main() -> None:
         causes = ["All causes"] + sorted(late_df["main_cause"].unique().tolist())
         picked_cause = st.selectbox("Filter by main delay cause", causes, index=0)
         shown = late_df if picked_cause == "All causes" else late_df[late_df["main_cause"] == picked_cause]
-        shown = shown.sort_values("total_min", ascending=False)
+        shown = shown.sort_values("total_min", ascending=False).copy()
 
+        notes_map = st.session_state["manager_notes"]
         display_late = shown[[
             "order_id", "store_area", "time_slot", "category",
             "pick_min", "pack_min", "wait_min", "road_min",
-            "total_min", "delay_by_min", "main_cause", "suggested_fix",
+            "total_min", "delay_by_min", "main_cause",
         ]].rename(columns={
             "order_id": "Order",
             "store_area": "Area",
@@ -653,9 +665,49 @@ def main() -> None:
             "total_min": "Total (m)",
             "delay_by_min": "Late by (m)",
             "main_cause": "Main cause",
-            "suggested_fix": "Recommended action",
-        })
-        st.dataframe(display_late, width="stretch", hide_index=True, height=540)
+        }).reset_index(drop=True)
+        display_late["Your action / note"] = display_late["Order"].astype(str).map(lambda oid: notes_map.get(oid, ""))
+
+        read_only_cols = [c for c in display_late.columns if c != "Your action / note"]
+        edited = st.data_editor(
+            display_late,
+            width="stretch",
+            hide_index=True,
+            height=520,
+            disabled=read_only_cols,
+            column_config={
+                "Your action / note": st.column_config.TextColumn(
+                    "Your action / note",
+                    help="Double-click to type your action for this order. Saved automatically into the Excel export.",
+                    width="large",
+                ),
+            },
+            key="late_orders_editor",
+        )
+
+        # Save edited notes into session_state so they persist across filters & export to Excel
+        updated_notes = False
+        for oid, note_val in zip(edited["Order"].astype(str), edited["Your action / note"].fillna("").astype(str)):
+            if notes_map.get(oid, "") != note_val:
+                notes_map[oid] = note_val
+                updated_notes = True
+        if updated_notes:
+            st.session_state["manager_notes"] = notes_map
+            # Rebuild download button immediately with the newly saved notes
+            excel_bytes = build_excel_report(
+                filtered_df,
+                target_minutes=float(target_minutes),
+                goal_pct=float(goal_pct),
+                manager_notes=notes_map,
+            )
+            download_slot.download_button(
+                label="Download Excel report",
+                data=excel_bytes,
+                file_name="Dark_Store_SLA_Shift_Report.xlsx",
+                mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                type="primary",
+                width="stretch",
+            )
 
     # ---- PAGE 3: AREA AND SHIFT ----
     elif page == "Area and shift":

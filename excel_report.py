@@ -123,9 +123,11 @@ def build_excel_report(
     df: pd.DataFrame,
     target_minutes: float = 10.0,
     goal_pct: float = 80.0,
+    manager_notes: dict[str, str] | None = None,
 ) -> bytes:
     """Create the 4-tab Excel shift report and return it as bytes for download."""
     summary = compute_summary(df, target_minutes=target_minutes, goal_pct=goal_pct)
+    notes_map = manager_notes or {}
     wb = Workbook()
 
     # ------------------------------------------------------------------
@@ -269,7 +271,7 @@ def build_excel_report(
         "Total (m)": df["total_min"],
         "Late By (m)": df["delay_by_min"],
         "Main Delay Cause": df["main_cause"],
-        "Suggested Fix": df["suggested_fix"],
+        "Action / Note": df["order_id"].astype(str).map(lambda oid: notes_map.get(oid, "")),
     })
     ws_all = wb.create_sheet("All Orders")
     _write_table_sheet(ws_all, all_cols, status_col="Status", goal_pct=goal_pct)
