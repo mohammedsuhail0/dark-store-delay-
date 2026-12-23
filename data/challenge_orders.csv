@@ -1,0 +1,501 @@
+order_id,store_area,order_date,category,status,order_time,picked_time,packed_time,dispatched_time,delivered_time,rider_id
+CH-001,Madhapur,2026-12-05,Snacks & Drinks,Delivered,16:41:00,16:42:06,16:42:43,16:43:36,16:46:04,R-19
+CH-002,Banjara Hills,2026-12-05,Grocery Staples,Delivered,19:28:00,19:29:33,19:30:06,19:31:09,19:39:48,R-22
+CH-003,Bandlaguda,2026-12-03,Snacks & Drinks,Delivered,13:22:00,13:26:49,13:27:43,13:28:55,13:31:20,R-11
+CH-004,Madhapur,2026-12-03,Personal Care,Delivered,16:29:00,16:30:35,16:31:26,16:32:05,16:34:54,R-12
+CH-005,Kukatpally,2026-12-04,Grocery Staples,Delivered,15:57:00,15:58:27,15:59:00,15:59:48,16:02:30,R-20
+CH-006,Bandlaguda,2026-12-03,Grocery Staples,Delivered,21:54:00,21:55:50,21:56:34,21:57:23,21:59:13,R-08
+CH-007,Kondapur,2026-12-05,Fruits & Veg,Delivered,21:56:00,21:57:39,21:58:22,21:58:53,22:01:45,R-04
+CH-008,Gachibowli,2026-12-06,Grocery Staples,Delivered,19:59:00,20:00:53,20:06:43,20:07:26,20:10:26,R-21
+CH-009,Banjara Hills,2026-12-04,Grocery Staples,Delivered,20:27:00,20:28:45,20:29:15,20:29:46,20:39:19,R-17
+CH-010,Bandlaguda,2026-12-03,Snacks & Drinks,Delivered,21:44:00,21:45:28,21:46:23,21:47:26,21:49:54,R-02
+CH-011,Kukatpally,2026-12-01,Snacks & Drinks,Delivered,15:28:00,15:29:42,15:30:27,15:31:13,15:34:10,R-14
+CH-012,Gachibowli,2026-12-06,Grocery Staples,Delivered,21:17:00,21:18:20,21:18:56,21:20:01,21:22:00,R-01
+CH-013,Madhapur,2026-12-05,Fruits & Veg,Delivered,15:59:00,16:00:33,16:01:09,16:01:39,16:03:30,R-18
+CH-014,Kukatpally,2026-12-03,Snacks & Drinks,Delivered,12:42:00,12:43:42,12:44:40,12:45:28,12:48:08,R-05
+CH-015,Banjara Hills,2026-12-02,Dairy & Breakfast,Delivered,16:38:00,16:39:27,16:40:00,16:40:56,16:43:51,R-19
+CH-016,Kukatpally,2026-12-02,Personal Care,Delivered,15:33:00,15:34:20,15:35:19,15:36:02,15:37:55,R-12
+CH-017,Gachibowli,2026-12-01,Snacks & Drinks,Delivered,21:01:00,21:02:18,21:02:57,21:03:37,21:05:34,R-15
+CH-018,Banjara Hills,2026-12-02,Personal Care,Delivered,20:37:00,20:38:23,20:39:03,20:39:56,20:46:56,R-13
+CH-019,Madhapur,2026-12-02,Dairy & Breakfast,Delivered,19:02:00,19:03:50,19:04:21,19:05:27,19:08:01,R-16
+CH-020,Gachibowli,2026-12-05,Fruits & Veg,Delivered,12:13:00,12:14:28,12:15:27,12:15:59,12:18:48,R-13
+CH-021,Kukatpally,2026-12-01,Grocery Staples,Delivered,16:24:00,16:25:19,16:25:57,16:26:45,16:29:29,R-14
+CH-022,Kukatpally,2026-12-05,Grocery Staples,Delivered,12:30:00,12:31:28,12:32:14,12:32:51,12:34:46,R-07
+CH-023,Kondapur,2026-12-04,Fruits & Veg,Delivered,21:41:00,21:42:29,21:43:24,21:44:29,21:46:30,R-01
+CH-024,Kukatpally,2026-12-06,Dairy & Breakfast,Delivered,14:36:00,14:37:12,14:38:01,14:38:38,14:41:20,R-07
+CH-025,Banjara Hills,2026-12-06,Snacks & Drinks,Delivered,18:35:00,18:36:42,18:37:15,18:38:00,18:44:17,R-12
+CH-026,Gachibowli,2026-12-01,Dairy & Breakfast,Delivered,18:32:00,18:33:32,18:38:38,18:39:47,18:41:47,R-01
+CH-027,Bandlaguda,2026-12-01,Snacks & Drinks,Delivered,15:03:00,15:04:01,15:04:35,15:05:32,15:08:02,R-12
+CH-028,Kukatpally,2026-12-06,Grocery Staples,Delivered,18:45:00,18:46:50,18:47:29,18:55:12,18:57:33,R-04
+CH-029,Gachibowli,2026-12-06,Snacks & Drinks,Delivered,20:59:00,21:00:16,21:01:11,21:01:38,21:04:17,R-01
+CH-030,Kukatpally,2026-12-01,Snacks & Drinks,Delivered,13:19:00,13:20:17,13:21:14,13:22:04,13:24:17,R-18
+CH-031,Madhapur,2026-12-01,Fruits & Veg,Cancelled,12:07:00,,,,,
+CH-032,Banjara Hills,2026-12-06,Snacks & Drinks,Cancelled,18:19:00,,,,,
+CH-033,Banjara Hills,2026-12-04,Dairy & Breakfast,Delivered,14:24:00,14:25:23,14:26:00,14:26:30,14:28:57,R-22
+CH-034,Gachibowli,2026-12-04,Personal Care,Delivered,19:56:00,19:57:08,20:02:14,20:02:51,20:05:13,R-11
+CH-035,Kondapur,2026-12-02,Personal Care,Cancelled,12:35:00,,,,,
+CH-036,Banjara Hills,2026-12-05,Snacks & Drinks,Delivered,14:48:00,14:49:03,14:49:58,14:50:52,14:52:57,R-02
+CH-037,Kondapur,2026-12-06,Personal Care,Delivered,20:57:00,20:58:38,20:59:19,21:00:21,21:02:49,R-09
+CH-038,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,14:40:00,14:41:44,14:42:41,14:43:37,14:45:47,R-06
+CH-039,Gachibowli,2026-12-01,Grocery Staples,Delivered,12:22:00,12:23:45,12:24:36,12:25:38,12:28:12,R-03
+CH-040,Kukatpally,2026-12-03,Snacks & Drinks,Delivered,18:08:00,18:09:05,18:10:02,18:17:09,18:19:58,R-10
+CH-041,Banjara Hills,2026-12-04,Fruits & Veg,Delivered,21:34:00,21:35:28,21:36:17,21:36:49,21:43:39,R-13
+CH-042,Kukatpally,2026-12-01,Personal Care,Delivered,13:47:00,13:48:43,13:49:18,13:49:56,13:52:23,R-12
+CH-043,Kondapur,2026-12-06,Grocery Staples,Cancelled,12:40:00,,,,,
+CH-044,Banjara Hills,2026-12-03,Grocery Staples,Delivered,21:51:00,21:52:42,21:53:38,21:54:28,22:01:25,R-11
+CH-045,Banjara Hills,2026-12-01,Dairy & Breakfast,Delivered,12:32:00,12:33:38,12:34:31,12:35:35,12:37:28,R-10
+CH-046,Kondapur,2026-12-05,Personal Care,Delivered,12:15:00,12:16:53,12:17:38,12:18:44,12:21:24,R-13
+CH-047,Kukatpally,2026-12-01,Personal Care,Delivered,13:22:00,13:23:27,13:24:14,13:24:50,13:27:04,R-15
+CH-048,Banjara Hills,2026-12-01,Snacks & Drinks,Delivered,10:51:00,10:52:17,10:53:10,10:53:45,10:55:56,R-17
+CH-049,Banjara Hills,2026-12-06,Snacks & Drinks,Delivered,13:42:00,13:43:22,13:43:57,13:45:00,13:47:04,R-12
+CH-050,Kukatpally,2026-12-05,Grocery Staples,Delivered,20:24:00,20:25:24,20:26:11,20:32:22,20:34:41,R-04
+CH-051,Kukatpally,2026-12-04,Snacks & Drinks,Delivered,20:16:00,20:17:34,20:18:11,20:23:56,20:26:24,R-10
+CH-052,Banjara Hills,2026-12-04,Grocery Staples,Delivered,18:01:00,18:02:18,18:03:00,18:03:29,18:11:41,R-22
+CH-053,Gachibowli,2026-12-04,Personal Care,Delivered,16:22:00,16:23:03,16:29:18,16:29:50,16:31:57,R-05
+CH-054,Kukatpally,2026-12-04,Personal Care,Delivered,18:53:00,18:54:26,18:55:23,19:00:55,19:02:46,R-04
+CH-055,Gachibowli,2026-12-02,Snacks & Drinks,Delivered,14:50:00,14:51:15,14:52:04,14:52:32,14:55:10,R-18
+CH-056,Madhapur,2026-12-02,Fruits & Veg,Delivered,12:29:00,12:30:36,12:31:27,12:31:55,12:34:13,R-17
+CH-057,Gachibowli,2026-12-01,Personal Care,Delivered,18:01:00,18:02:23,18:09:09,18:10:08,18:13:07,R-16
+CH-058,Gachibowli,2026-12-03,Snacks & Drinks,Delivered,14:38:00,14:39:26,14:40:06,14:40:42,14:43:16,R-05
+CH-059,Madhapur,2026-12-03,Grocery Staples,Delivered,20:53:00,20:54:11,20:54:49,20:55:53,20:58:10,R-07
+CH-060,Banjara Hills,2026-12-01,Fruits & Veg,Delivered,20:46:00,20:47:36,20:48:26,20:49:27,20:57:04,R-03
+CH-061,Banjara Hills,2026-12-04,Personal Care,Delivered,18:20:00,18:21:19,18:21:51,18:22:42,18:31:38,R-17
+CH-062,Banjara Hills,2026-12-05,Grocery Staples,Cancelled,18:13:00,,,,,
+CH-063,Kondapur,2026-12-05,Dairy & Breakfast,Delivered,15:08:00,15:09:43,15:10:21,15:11:27,15:13:50,R-18
+CH-064,Gachibowli,2026-12-06,Snacks & Drinks,Delivered,14:25:00,14:26:39,14:27:15,14:28:08,14:30:47,R-05
+CH-065,Gachibowli,2026-12-06,Dairy & Breakfast,Delivered,12:36:00,12:37:36,12:38:07,12:39:09,12:42:05,R-06
+CH-066,Kondapur,2026-12-06,Snacks & Drinks,Delivered,21:22:00,21:23:09,21:24:00,21:25:00,21:27:37,R-14
+CH-067,Gachibowli,2026-12-05,Personal Care,Delivered,16:01:00,16:02:28,16:08:18,16:08:46,16:11:23,R-11
+CH-068,Kondapur,2026-12-01,Personal Care,Delivered,09:03:00,09:04:32,09:05:23,09:06:26,09:08:33,R-01
+CH-069,Kondapur,2026-12-01,Personal Care,Delivered,13:27:00,13:28:11,13:29:06,13:29:42,13:32:18,R-16
+CH-070,Kondapur,2026-12-04,Snacks & Drinks,Delivered,12:46:00,12:47:46,12:48:37,12:49:47,12:52:20,R-15
+CH-071,Banjara Hills,2026-12-02,Personal Care,Delivered,16:47:00,16:48:41,16:49:22,16:50:19,16:52:57,R-04
+CH-072,Kondapur,2026-12-02,Dairy & Breakfast,Delivered,18:57:00,18:58:53,18:59:24,19:00:35,19:03:10,R-21
+CH-073,Kukatpally,2026-12-04,Snacks & Drinks,Delivered,19:00:00,19:01:25,19:02:03,19:07:15,19:10:14,R-05
+CH-074,Banjara Hills,2026-12-04,Dairy & Breakfast,Delivered,21:24:00,21:25:32,21:26:30,21:27:26,21:34:29,R-22
+CH-075,Madhapur,2026-12-05,Grocery Staples,Delivered,15:52:00,15:53:44,15:54:42,15:55:45,15:57:54,R-03
+CH-076,Banjara Hills,2026-12-04,Fruits & Veg,Delivered,10:36:00,10:37:43,10:38:37,10:39:47,10:42:19,R-18
+CH-077,Madhapur,2026-12-02,Dairy & Breakfast,Delivered,20:01:00,20:02:05,20:02:51,20:03:27,20:06:25,R-03
+CH-078,Banjara Hills,2026-12-03,Personal Care,Delivered,12:45:00,12:46:52,12:47:29,12:48:27,12:50:49,R-08
+CH-079,Bandlaguda,2026-12-03,Dairy & Breakfast,Cancelled,16:26:00,,,,,
+CH-080,Kondapur,2026-12-02,Personal Care,Delivered,12:49:00,12:50:26,12:51:07,12:51:56,12:54:20,R-07
+CH-081,Bandlaguda,2026-12-02,Fruits & Veg,Delivered,16:18:00,16:19:28,16:20:06,16:20:51,16:23:32,R-01
+CH-082,Kukatpally,2026-12-02,Personal Care,Delivered,20:33:00,20:34:20,20:34:57,20:40:50,20:42:50,R-04
+CH-083,Madhapur,2026-12-01,Grocery Staples,Delivered,14:15:00,14:16:14,14:17:08,14:17:57,14:20:51,R-03
+CH-084,Kukatpally,2026-12-01,Dairy & Breakfast,Delivered,21:13:00,21:14:34,21:15:25,21:22:07,21:24:27,R-12
+CH-085,Gachibowli,2026-12-05,Grocery Staples,Delivered,20:40:00,20:41:52,20:42:49,20:43:59,20:46:34,R-16
+CH-086,Madhapur,2026-12-06,Snacks & Drinks,Delivered,12:04:00,12:05:00,12:05:49,12:06:15,12:09:10,R-03
+CH-087,Gachibowli,2026-12-06,Personal Care,Delivered,12:33:00,12:34:13,12:35:08,12:35:58,12:38:02,R-13
+CH-088,Bandlaguda,2026-12-01,Fruits & Veg,Delivered,13:26:00,13:32:39,13:33:29,13:34:02,13:36:07,R-17
+CH-089,Kukatpally,2026-12-06,Grocery Staples,Delivered,13:41:00,13:42:05,13:42:45,13:43:45,13:45:42,R-19
+CH-090,Banjara Hills,2026-12-04,Dairy & Breakfast,Delivered,20:55:00,20:56:37,20:57:17,20:58:05,21:04:14,R-13
+CH-091,Madhapur,2026-12-06,Grocery Staples,Delivered,18:36:00,18:37:51,18:38:23,18:39:20,18:41:10,R-09
+CH-092,Kondapur,2026-12-02,Fruits & Veg,Delivered,14:19:00,14:20:31,14:21:31,14:22:04,14:24:46,R-01
+CH-093,Madhapur,2026-12-02,Snacks & Drinks,Delivered,21:45:00,21:46:05,21:46:55,21:47:55,21:49:54,R-17
+CH-094,Gachibowli,2026-12-02,Grocery Staples,Delivered,12:00:00,12:01:17,12:01:59,12:02:35,12:04:55,R-10
+CH-095,Kondapur,2026-12-01,Grocery Staples,Delivered,18:28:00,18:29:05,18:30:00,18:30:45,18:32:38,R-13
+CH-096,Kukatpally,2026-12-06,Grocery Staples,Delivered,19:53:00,19:54:24,19:55:13,20:02:39,20:05:29,R-04
+CH-097,Banjara Hills,2026-12-02,Personal Care,Delivered,09:44:00,09:45:53,09:46:53,09:47:28,09:50:06,R-11
+CH-098,Kondapur,2026-12-02,Fruits & Veg,Delivered,13:38:00,13:39:29,13:40:05,13:40:55,13:43:49,R-18
+CH-099,Bandlaguda,2026-12-04,Snacks & Drinks,Delivered,14:15:00,14:21:06,14:21:58,14:23:02,14:25:12,R-22
+CH-100,Banjara Hills,2026-12-04,Dairy & Breakfast,Delivered,15:40:00,15:41:03,15:41:42,15:42:08,15:44:39,R-11
+CH-101,Banjara Hills,2026-12-02,Snacks & Drinks,Delivered,20:44:00,20:45:29,20:46:24,20:47:33,20:55:37,R-20
+CH-102,Banjara Hills,2026-12-03,Snacks & Drinks,Delivered,20:48:00,20:49:12,20:49:55,20:50:40,20:59:47,R-08
+CH-103,Banjara Hills,2026-12-06,Personal Care,Delivered,14:55:00,14:56:06,14:56:42,14:57:30,14:59:46,R-06
+CH-104,Bandlaguda,2026-12-01,Personal Care,Delivered,12:34:00,12:39:25,12:40:02,12:40:32,12:43:03,R-21
+CH-105,Madhapur,2026-12-03,Grocery Staples,Cancelled,13:57:00,,,,,
+CH-106,Madhapur,2026-12-04,Snacks & Drinks,Delivered,19:40:00,19:41:35,19:42:30,19:43:03,19:45:48,R-16
+CH-107,Kukatpally,2026-12-01,Personal Care,Delivered,12:22:00,12:23:24,12:24:23,12:25:31,12:28:25,R-18
+CH-108,Bandlaguda,2026-12-06,Dairy & Breakfast,Delivered,12:29:00,12:35:29,12:36:12,12:36:39,12:39:01,R-02
+CH-109,Bandlaguda,2026-12-01,Dairy & Breakfast,Delivered,15:16:00,15:17:28,15:18:11,15:18:52,15:20:52,R-05
+CH-110,Banjara Hills,2026-12-03,Personal Care,Delivered,20:49:00,20:50:42,20:51:33,20:52:15,21:00:13,R-21
+CH-111,Madhapur,2026-12-03,Personal Care,Delivered,19:20:00,19:21:33,19:22:20,19:22:55,19:25:42,R-17
+CH-112,Kondapur,2026-12-01,Personal Care,Delivered,15:35:00,15:36:28,15:37:07,15:38:06,15:40:57,R-07
+CH-113,Gachibowli,2026-12-03,Personal Care,Delivered,15:52:00,15:53:51,16:00:31,16:01:37,16:03:43,R-20
+CH-114,Banjara Hills,2026-12-06,Snacks & Drinks,Delivered,19:58:00,19:59:07,19:59:47,20:00:42,20:09:01,R-22
+CH-115,Madhapur,2026-12-04,Snacks & Drinks,Delivered,20:48:00,20:49:32,20:50:19,20:51:00,20:53:43,R-13
+CH-116,Gachibowli,2026-12-04,Snacks & Drinks,Delivered,20:00:00,20:01:25,20:02:13,20:03:18,20:05:27,R-18
+CH-117,Madhapur,2026-12-04,Fruits & Veg,Delivered,19:16:00,19:17:49,19:18:48,19:19:24,19:21:27,R-02
+CH-118,Madhapur,2026-12-06,Dairy & Breakfast,Delivered,12:23:00,12:24:52,12:25:38,12:26:07,12:28:39,R-17
+CH-119,Gachibowli,2026-12-02,Personal Care,Delivered,10:06:00,10:07:12,10:08:03,10:08:30,10:10:26,R-03
+CH-120,Banjara Hills,2026-12-04,Grocery Staples,Delivered,09:53:00,09:54:01,09:54:54,09:55:32,09:58:26,R-18
+CH-121,Gachibowli,2026-12-01,Grocery Staples,Delivered,12:26:00,12:27:14,12:28:12,12:29:02,12:31:34,R-02
+CH-122,Madhapur,2026-12-04,Grocery Staples,Delivered,21:52:00,21:53:34,21:54:08,21:54:32,21:57:16,R-04
+CH-123,Kondapur,2026-12-06,Grocery Staples,Delivered,13:29:00,13:30:08,13:30:48,13:31:49,13:34:27,R-01
+CH-124,Madhapur,2026-12-01,Dairy & Breakfast,Delivered,15:23:00,15:24:04,15:25:04,15:25:46,15:28:22,R-09
+CH-125,Banjara Hills,2026-12-03,Dairy & Breakfast,Delivered,13:05:00,13:06:30,13:07:25,13:07:53,13:09:57,R-18
+CH-126,Kukatpally,2026-12-02,Dairy & Breakfast,Delivered,12:35:00,12:36:06,12:36:44,12:37:39,12:39:53,R-07
+CH-127,Kondapur,2026-12-06,Snacks & Drinks,Delivered,16:38:00,16:39:54,16:40:48,16:41:50,16:43:42,R-18
+CH-128,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,19:40:00,19:41:50,19:42:25,19:50:14,19:53:06,R-04
+CH-129,Kondapur,2026-12-06,Snacks & Drinks,Delivered,12:52:00,12:53:26,12:54:05,12:54:35,12:57:31,R-02
+CH-130,Madhapur,2026-12-01,Snacks & Drinks,Delivered,19:56:00,19:57:11,19:57:57,19:58:22,20:00:33,R-01
+CH-131,Gachibowli,2026-12-04,Snacks & Drinks,Delivered,12:33:00,12:34:37,12:35:23,12:36:17,12:38:08,R-22
+CH-132,Banjara Hills,2026-12-04,Grocery Staples,Delivered,21:44:00,21:45:34,21:46:14,21:46:55,21:54:14,R-21
+CH-133,Banjara Hills,2026-12-05,Snacks & Drinks,Delivered,20:55:00,20:56:34,20:57:31,20:58:33,21:07:30,R-02
+CH-134,Gachibowli,2026-12-02,Personal Care,Delivered,09:55:00,09:56:22,09:57:13,09:58:08,10:00:22,R-04
+CH-135,Kukatpally,2026-12-02,Fruits & Veg,Delivered,13:41:00,13:42:53,13:43:37,13:44:34,13:46:31,R-17
+CH-136,Bandlaguda,2026-12-06,Snacks & Drinks,Delivered,12:08:00,12:13:27,12:14:06,12:14:45,12:17:04,R-14
+CH-137,Banjara Hills,2026-12-04,Grocery Staples,Delivered,13:24:00,13:25:47,13:26:35,13:27:34,13:30:03,R-16
+CH-138,Kukatpally,2026-12-02,Snacks & Drinks,Delivered,21:46:00,21:47:40,21:48:34,21:55:50,21:58:40,R-06
+CH-139,Madhapur,2026-12-06,Grocery Staples,Delivered,12:49:00,12:50:17,12:50:59,12:52:03,12:53:54,R-09
+CH-140,Gachibowli,2026-12-06,Snacks & Drinks,Delivered,19:02:00,19:03:48,19:09:23,19:10:20,19:12:13,R-17
+CH-141,Banjara Hills,2026-12-04,Grocery Staples,Delivered,19:05:00,19:06:37,19:07:11,19:07:38,19:15:19,R-11
+CH-142,Banjara Hills,2026-12-03,Snacks & Drinks,Delivered,21:39:00,21:40:01,21:40:39,21:41:11,21:50:19,R-09
+CH-143,Bandlaguda,2026-12-06,Personal Care,Delivered,19:04:00,19:05:07,19:06:01,19:06:44,19:08:45,R-03
+CH-144,Banjara Hills,2026-12-05,Snacks & Drinks,Cancelled,14:44:00,,,,,
+CH-145,Banjara Hills,2026-12-01,Fruits & Veg,Cancelled,10:45:00,,,,,
+CH-146,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,09:03:00,09:04:32,09:05:05,09:06:06,09:08:08,R-20
+CH-147,Kondapur,2026-12-02,Grocery Staples,Delivered,13:02:00,13:03:02,13:03:33,13:04:22,13:06:46,R-15
+CH-148,Gachibowli,2026-12-01,Personal Care,Delivered,19:57:00,19:58:38,20:04:05,20:05:12,20:07:22,R-03
+CH-149,Madhapur,2026-12-02,Fruits & Veg,Delivered,12:32:00,12:33:02,12:33:57,12:34:21,12:36:24,R-01
+CH-150,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,14:05:00,14:06:27,14:07:07,14:07:48,14:10:35,R-08
+CH-151,Madhapur,2026-12-02,Fruits & Veg,Delivered,20:26:00,20:27:28,20:28:01,20:28:32,20:31:03,R-15
+CH-152,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,20:38:00,20:39:32,20:40:21,20:40:55,20:43:44,R-03
+CH-153,Gachibowli,2026-12-01,Dairy & Breakfast,Delivered,13:53:00,13:54:26,13:55:22,13:56:11,13:58:08,R-18
+CH-154,Madhapur,2026-12-05,Dairy & Breakfast,Delivered,20:38:00,20:39:16,20:40:01,20:40:26,20:42:43,R-11
+CH-155,Kukatpally,2026-12-03,Snacks & Drinks,Delivered,18:03:00,18:04:52,18:05:29,18:11:36,18:13:52,R-17
+CH-156,Kondapur,2026-12-02,Snacks & Drinks,Delivered,18:16:00,18:17:05,18:17:43,18:18:29,18:21:28,R-22
+CH-157,Gachibowli,2026-12-02,Dairy & Breakfast,Delivered,14:52:00,14:53:54,14:54:36,14:55:07,14:57:53,R-19
+CH-158,Madhapur,2026-12-02,Personal Care,Delivered,20:00:00,20:01:48,20:02:46,20:03:44,20:05:54,R-21
+CH-159,Kondapur,2026-12-02,Fruits & Veg,Delivered,19:25:00,19:26:12,19:26:56,19:28:07,19:30:51,R-22
+CH-160,Banjara Hills,2026-12-01,Snacks & Drinks,Delivered,10:56:00,10:57:06,10:58:06,10:58:58,11:01:26,R-01
+CH-161,Kukatpally,2026-12-04,Fruits & Veg,Delivered,13:58:00,13:59:44,14:00:21,14:01:21,14:03:19,R-06
+CH-162,Bandlaguda,2026-12-06,Personal Care,Delivered,14:27:00,14:31:19,14:32:08,14:32:57,14:35:44,R-15
+CH-163,Bandlaguda,2026-12-02,Fruits & Veg,Delivered,18:06:00,18:07:32,18:08:21,18:08:53,18:10:55,R-12
+CH-164,Bandlaguda,2026-12-01,Fruits & Veg,Delivered,15:10:00,15:11:29,15:12:29,15:13:26,15:15:42,R-11
+CH-165,Kondapur,2026-12-04,Snacks & Drinks,Delivered,13:18:00,13:19:47,13:20:43,13:21:09,13:23:11,R-12
+CH-166,Madhapur,2026-12-01,Fruits & Veg,Delivered,19:27:00,19:28:48,19:29:33,19:30:00,19:32:40,R-16
+CH-167,Madhapur,2026-12-03,Fruits & Veg,Delivered,12:14:00,12:15:20,12:16:03,12:16:54,12:18:45,R-18
+CH-168,Gachibowli,2026-12-01,Grocery Staples,Delivered,21:49:00,21:50:14,21:50:47,21:51:15,21:53:17,R-21
+CH-169,Madhapur,2026-12-01,Dairy & Breakfast,Delivered,12:10:00,12:11:45,12:12:15,12:13:26,12:15:22,R-09
+CH-170,Banjara Hills,2026-12-03,Dairy & Breakfast,Delivered,18:52:00,18:53:28,18:54:04,18:54:34,19:01:58,R-07
+CH-171,Banjara Hills,2026-12-01,Grocery Staples,Delivered,19:52:00,19:53:43,19:54:35,19:55:42,20:02:19,R-07
+CH-172,Gachibowli,2026-12-06,Personal Care,Delivered,20:24:00,20:25:43,20:26:41,20:27:31,20:29:54,R-02
+CH-173,Kukatpally,2026-12-02,Fruits & Veg,Delivered,14:18:00,14:19:28,14:20:08,14:21:05,14:23:11,R-15
+CH-174,Bandlaguda,2026-12-01,Snacks & Drinks,Delivered,20:40:00,20:41:33,20:42:30,20:43:24,20:45:47,R-09
+CH-175,Gachibowli,2026-12-01,Grocery Staples,Delivered,14:17:00,14:18:50,14:19:34,14:20:09,14:22:13,R-02
+CH-176,Gachibowli,2026-12-03,Snacks & Drinks,Delivered,14:36:00,14:37:51,14:38:21,14:39:05,14:41:17,R-09
+CH-177,Gachibowli,2026-12-05,Dairy & Breakfast,Delivered,13:29:00,13:30:46,13:31:34,13:32:17,13:35:06,R-15
+CH-178,Madhapur,2026-12-05,Fruits & Veg,Delivered,18:25:00,18:26:15,18:27:10,18:27:49,18:30:36,R-08
+CH-179,Bandlaguda,2026-12-04,Dairy & Breakfast,Delivered,09:34:00,09:35:46,09:36:20,09:37:04,09:40:03,R-01
+CH-180,Bandlaguda,2026-12-05,Snacks & Drinks,Delivered,14:24:00,14:28:35,14:29:14,14:29:41,14:32:09,R-22
+CH-181,Kondapur,2026-12-02,Personal Care,Delivered,15:02:00,15:03:29,15:04:12,15:05:04,15:07:10,R-20
+CH-182,Bandlaguda,2026-12-01,Fruits & Veg,Delivered,12:49:00,12:56:40,12:57:25,12:58:21,13:00:11,R-05
+CH-183,Kondapur,2026-12-01,Fruits & Veg,Delivered,20:05:00,20:06:43,20:07:42,20:08:13,20:10:45,R-09
+CH-184,Kukatpally,2026-12-05,Dairy & Breakfast,Delivered,21:09:00,21:10:20,21:11:19,21:16:41,21:19:31,R-15
+CH-185,Bandlaguda,2026-12-04,Snacks & Drinks,Delivered,15:17:00,15:18:34,15:19:07,15:20:05,15:22:58,R-15
+CH-186,Banjara Hills,2026-12-01,Dairy & Breakfast,Delivered,10:44:00,10:45:52,10:46:48,10:47:48,10:49:57,R-15
+CH-187,Gachibowli,2026-12-04,Personal Care,Delivered,21:28:00,21:29:19,21:29:54,21:30:44,21:33:15,R-02
+CH-188,Kondapur,2026-12-02,Dairy & Breakfast,Delivered,12:46:00,12:47:21,12:48:04,12:48:56,12:51:54,R-06
+CH-189,Bandlaguda,2026-12-02,Fruits & Veg,Delivered,13:49:00,13:56:39,13:57:17,13:58:26,14:00:21,R-22
+CH-190,Kondapur,2026-12-05,Personal Care,Delivered,14:11:00,14:12:16,14:12:56,14:14:06,14:16:30,R-17
+CH-191,Kondapur,2026-12-06,Grocery Staples,Delivered,12:25:00,12:26:18,12:27:01,12:28:03,12:30:42,R-09
+CH-192,Kukatpally,2026-12-01,Fruits & Veg,Delivered,21:04:00,21:05:33,21:06:26,21:13:05,21:15:53,R-12
+CH-193,Gachibowli,2026-12-06,Personal Care,Delivered,13:48:00,13:49:02,13:49:51,13:50:49,13:53:00,R-10
+CH-194,Banjara Hills,2026-12-01,Fruits & Veg,Delivered,21:13:00,21:14:03,21:14:56,21:15:41,21:23:46,R-18
+CH-195,Gachibowli,2026-12-05,Dairy & Breakfast,Delivered,20:46:00,20:47:33,20:48:28,20:49:29,20:52:24,R-14
+CH-196,Madhapur,2026-12-01,Fruits & Veg,Delivered,10:36:00,10:37:49,10:38:29,10:39:36,10:41:45,R-09
+CH-197,Kukatpally,2026-12-01,Grocery Staples,Delivered,10:22:00,10:23:19,10:24:09,10:25:03,10:27:37,R-03
+CH-198,Madhapur,2026-12-05,Dairy & Breakfast,Delivered,14:54:00,14:55:46,14:56:34,14:57:38,15:00:34,R-03
+CH-199,Banjara Hills,2026-12-06,Personal Care,Delivered,18:03:00,18:04:33,18:05:10,18:05:38,18:12:34,R-21
+CH-200,Kondapur,2026-12-06,Dairy & Breakfast,Delivered,18:36:00,18:37:31,18:38:27,18:38:56,18:41:22,R-10
+CH-201,Kondapur,2026-12-03,Snacks & Drinks,Delivered,15:57:00,15:58:01,15:58:48,15:59:59,16:02:23,R-13
+CH-202,Kukatpally,2026-12-03,Snacks & Drinks,Delivered,16:58:00,16:59:44,17:00:18,17:00:58,17:03:24,R-11
+CH-203,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,21:45:00,21:46:02,21:46:42,21:47:10,21:49:25,R-12
+CH-204,Madhapur,2026-12-03,Grocery Staples,Delivered,18:10:00,18:11:21,18:12:10,18:13:06,18:15:41,R-22
+CH-205,Kondapur,2026-12-05,Dairy & Breakfast,Delivered,10:58:00,10:59:15,11:00:06,11:00:54,11:03:15,R-15
+CH-206,Bandlaguda,2026-12-05,Dairy & Breakfast,Delivered,19:33:00,19:34:35,19:35:07,19:35:32,19:38:13,R-09
+CH-207,Madhapur,2026-12-01,Personal Care,Delivered,15:58:00,15:59:35,16:00:25,16:00:51,16:03:45,R-14
+CH-208,Banjara Hills,2026-12-02,Snacks & Drinks,Delivered,15:06:00,15:07:10,15:07:58,15:09:03,15:11:17,R-09
+CH-209,Gachibowli,2026-12-01,Grocery Staples,Delivered,21:32:00,21:33:24,21:34:17,21:34:59,21:37:25,R-16
+CH-210,Kondapur,2026-12-04,Snacks & Drinks,Delivered,19:18:00,19:19:47,19:20:47,19:21:54,19:23:43,R-17
+CH-211,Kukatpally,2026-12-06,Personal Care,Delivered,14:21:00,14:22:01,14:22:36,14:23:18,14:25:51,R-20
+CH-212,Gachibowli,2026-12-04,Grocery Staples,Delivered,16:24:00,16:25:27,16:31:47,16:32:39,16:35:36,R-04
+CH-213,Bandlaguda,2026-12-06,Personal Care,Delivered,15:22:00,15:23:18,15:24:01,15:25:01,15:27:15,R-10
+CH-214,Gachibowli,2026-12-06,Personal Care,Delivered,12:56:00,12:57:37,12:58:28,12:59:26,13:01:44,R-02
+CH-215,Banjara Hills,2026-12-05,Personal Care,Delivered,19:21:00,19:22:21,19:22:57,19:23:58,19:32:12,R-16
+CH-216,Bandlaguda,2026-12-02,Snacks & Drinks,Delivered,16:26:00,16:27:02,16:27:38,16:28:03,16:30:32,R-15
+CH-217,Kondapur,2026-12-02,Dairy & Breakfast,Delivered,18:49:00,18:50:18,18:50:57,18:51:23,18:54:10,R-15
+CH-218,Banjara Hills,2026-12-03,Snacks & Drinks,Delivered,19:30:00,19:31:02,19:32:01,19:33:06,19:41:18,R-20
+CH-219,Kondapur,2026-12-04,Personal Care,Delivered,12:05:00,12:06:47,12:07:25,12:08:26,12:11:25,R-09
+CH-220,Kondapur,2026-12-01,Snacks & Drinks,Delivered,20:20:00,20:21:27,20:22:12,20:22:45,20:25:02,R-10
+CH-221,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,13:12:00,13:19:51,13:20:50,13:21:27,13:23:25,R-18
+CH-222,Bandlaguda,2026-12-02,Grocery Staples,Delivered,12:46:00,12:50:07,12:51:03,12:51:28,12:53:32,R-14
+CH-223,Kukatpally,2026-12-03,Dairy & Breakfast,Delivered,16:59:00,17:00:11,17:00:45,17:01:23,17:03:26,R-11
+CH-224,Banjara Hills,2026-12-05,Fruits & Veg,Delivered,20:57:00,20:58:50,20:59:23,21:00:01,21:07:37,R-16
+CH-225,Kukatpally,2026-12-03,Snacks & Drinks,Delivered,10:34:00,10:35:09,10:35:59,10:36:27,10:38:25,R-05
+CH-226,Madhapur,2026-12-04,Snacks & Drinks,Delivered,18:23:00,18:24:04,18:24:54,18:25:56,18:28:35,R-06
+CH-227,Bandlaguda,2026-12-03,Personal Care,Delivered,21:34:00,21:35:49,21:36:41,21:37:49,21:39:50,R-03
+CH-228,Madhapur,2026-12-04,Snacks & Drinks,Delivered,12:22:00,12:23:16,12:23:47,12:24:28,12:27:26,R-21
+CH-229,Banjara Hills,2026-12-06,Dairy & Breakfast,Delivered,10:02:00,10:03:17,10:03:59,10:05:05,10:08:02,R-15
+CH-230,Kondapur,2026-12-03,Dairy & Breakfast,Delivered,13:33:00,13:34:51,13:35:22,13:36:22,13:38:21,R-11
+CH-231,Kukatpally,2026-12-05,Personal Care,Delivered,20:37:00,20:38:12,20:38:57,20:46:44,20:48:32,R-19
+CH-232,Gachibowli,2026-12-01,Fruits & Veg,Delivered,19:58:00,19:59:08,20:04:32,20:05:12,20:08:03,R-08
+CH-233,Kukatpally,2026-12-03,Snacks & Drinks,Delivered,16:42:00,16:43:32,16:44:29,16:45:08,16:48:03,R-12
+CH-234,Banjara Hills,2026-12-02,Dairy & Breakfast,Delivered,19:38:00,19:39:51,19:40:24,19:40:50,19:49:34,R-03
+CH-235,Gachibowli,2026-12-04,Dairy & Breakfast,Cancelled,19:13:00,,,,,
+CH-236,Kondapur,2026-12-04,Grocery Staples,Cancelled,14:32:00,,,,,
+CH-237,Bandlaguda,2026-12-01,Personal Care,Delivered,19:20:00,19:21:06,19:21:56,19:22:51,19:24:55,R-22
+CH-238,Bandlaguda,2026-12-03,Grocery Staples,Delivered,12:15:00,12:20:05,12:21:03,12:21:36,12:23:49,R-08
+CH-239,Bandlaguda,2026-12-04,Fruits & Veg,Cancelled,19:12:00,,,,,
+CH-240,Madhapur,2026-12-04,Personal Care,Delivered,10:10:00,10:11:12,10:11:55,10:12:58,10:15:10,R-16
+CH-241,Kukatpally,2026-12-05,Dairy & Breakfast,Cancelled,15:49:00,,,,,
+CH-242,Kondapur,2026-12-06,Fruits & Veg,Delivered,10:44:00,10:45:08,10:45:41,10:46:38,10:48:36,R-11
+CH-243,Madhapur,2026-12-01,Snacks & Drinks,Delivered,12:25:00,12:26:18,12:27:00,12:28:00,12:30:14,R-05
+CH-244,Bandlaguda,2026-12-06,Fruits & Veg,Delivered,14:58:00,15:05:38,15:06:23,15:07:04,15:09:48,R-17
+CH-245,Kondapur,2026-12-06,Dairy & Breakfast,Delivered,18:01:00,18:02:24,18:02:55,18:03:24,18:06:20,R-15
+CH-246,Kukatpally,2026-12-04,Grocery Staples,Delivered,09:03:00,09:04:32,09:05:28,09:06:39,09:08:49,R-09
+CH-247,Bandlaguda,2026-12-05,Personal Care,Delivered,15:15:00,15:16:27,15:17:17,15:18:25,15:20:47,R-15
+CH-248,Gachibowli,2026-12-02,Grocery Staples,Delivered,19:58:00,19:59:07,20:05:55,20:07:06,20:09:36,R-13
+CH-249,Madhapur,2026-12-05,Dairy & Breakfast,Delivered,15:15:00,15:16:18,15:17:10,15:17:47,15:19:59,R-10
+CH-250,Bandlaguda,2026-12-02,Grocery Staples,Delivered,19:40:00,19:41:15,19:42:05,19:42:40,19:45:37,R-13
+CH-251,Gachibowli,2026-12-03,Dairy & Breakfast,Delivered,09:16:00,09:17:30,09:18:03,09:19:07,09:21:54,R-08
+CH-252,Kondapur,2026-12-02,Fruits & Veg,Delivered,16:57:00,16:58:17,16:59:07,17:00:14,17:02:24,R-04
+CH-253,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,12:42:00,12:43:01,12:43:46,12:44:46,12:46:53,R-22
+CH-254,Kondapur,2026-12-04,Fruits & Veg,Delivered,15:48:00,15:49:05,15:49:41,15:50:42,15:53:06,R-06
+CH-255,Kukatpally,2026-12-06,Snacks & Drinks,Delivered,18:43:00,18:44:06,18:44:45,18:52:15,18:54:55,R-02
+CH-256,Madhapur,2026-12-02,Dairy & Breakfast,Delivered,10:24:00,10:25:10,10:25:58,10:26:32,10:28:52,R-14
+CH-257,Bandlaguda,2026-12-01,Grocery Staples,Delivered,18:24:00,18:25:26,18:26:02,18:26:47,18:29:14,R-04
+CH-258,Banjara Hills,2026-12-01,Personal Care,Delivered,19:39:00,19:40:11,19:41:03,19:42:04,19:51:12,R-15
+CH-259,Kukatpally,2026-12-02,Personal Care,Delivered,14:08:00,14:09:40,14:10:29,14:10:55,14:13:15,R-18
+CH-260,Kukatpally,2026-12-05,Personal Care,Delivered,09:10:00,09:11:53,09:12:33,09:13:14,09:15:05,R-07
+CH-261,Banjara Hills,2026-12-03,Grocery Staples,Cancelled,21:19:00,,,,,
+CH-262,Kondapur,2026-12-05,Snacks & Drinks,Delivered,12:27:00,12:28:24,12:29:01,12:30:09,12:32:20,R-12
+CH-263,Madhapur,2026-12-03,Personal Care,Delivered,20:30:00,20:31:43,20:32:26,20:33:10,20:35:04,R-08
+CH-264,Bandlaguda,2026-12-05,Snacks & Drinks,Delivered,10:42:00,10:43:37,10:44:25,10:45:08,10:48:05,R-05
+CH-265,Bandlaguda,2026-12-02,Dairy & Breakfast,Delivered,13:07:00,13:12:42,13:13:13,13:14:04,13:16:28,R-11
+CH-266,Gachibowli,2026-12-02,Snacks & Drinks,Delivered,18:35:00,18:36:34,18:41:48,18:42:54,18:45:32,R-06
+CH-267,Gachibowli,2026-12-06,Snacks & Drinks,Delivered,21:16:00,21:17:41,21:18:14,21:19:20,21:21:40,R-02
+CH-268,Kukatpally,2026-12-05,Dairy & Breakfast,Delivered,13:05:00,13:06:08,13:06:41,13:07:48,13:09:50,R-20
+CH-269,Kukatpally,2026-12-01,Grocery Staples,Delivered,16:48:00,16:49:24,16:49:59,16:51:07,16:53:14,R-04
+CH-270,Madhapur,2026-12-02,Dairy & Breakfast,Delivered,21:18:00,21:19:24,21:20:00,21:20:26,21:22:17,R-20
+CH-271,Bandlaguda,2026-12-03,Grocery Staples,Delivered,21:28:00,21:29:29,21:30:15,21:30:41,21:32:34,R-17
+CH-272,Madhapur,2026-12-02,Fruits & Veg,Cancelled,12:08:00,,,,,
+CH-273,Gachibowli,2026-12-03,Dairy & Breakfast,Delivered,10:50:00,10:51:50,10:52:46,10:53:34,10:55:31,R-08
+CH-274,Bandlaguda,2026-12-05,Grocery Staples,Delivered,12:45:00,12:51:26,12:52:20,12:52:46,12:54:53,R-08
+CH-275,Kondapur,2026-12-05,Fruits & Veg,Delivered,14:35:00,14:36:42,14:37:21,14:37:55,14:40:15,R-01
+CH-276,Madhapur,2026-12-01,Fruits & Veg,Delivered,20:11:00,20:12:03,20:12:44,20:13:51,20:15:47,R-01
+CH-277,Gachibowli,2026-12-05,Snacks & Drinks,Delivered,21:40:00,21:41:13,21:41:48,21:42:18,21:45:17,R-01
+CH-278,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,12:23:00,12:28:46,12:29:45,12:30:29,12:33:07,R-03
+CH-279,Kondapur,2026-12-03,Personal Care,Delivered,12:45:00,12:46:21,12:47:18,12:48:18,12:50:09,R-06
+CH-280,Kukatpally,2026-12-02,Personal Care,Delivered,19:41:00,19:42:05,19:43:05,19:50:51,19:52:53,R-05
+CH-281,Banjara Hills,2026-12-01,Snacks & Drinks,Delivered,12:10:00,12:11:40,12:12:16,12:12:54,12:14:54,R-04
+CH-282,Kukatpally,2026-12-02,Dairy & Breakfast,Delivered,12:20:00,12:21:39,12:22:14,12:22:39,12:25:24,R-08
+CH-283,Gachibowli,2026-12-05,Snacks & Drinks,Delivered,15:48:00,15:49:49,15:55:14,15:56:25,15:59:14,R-02
+CH-284,Banjara Hills,2026-12-01,Snacks & Drinks,Delivered,14:56:00,14:57:42,14:58:35,14:59:19,15:01:42,R-05
+CH-285,Banjara Hills,2026-12-01,Snacks & Drinks,Delivered,13:45:00,13:46:22,13:46:58,13:48:04,13:50:54,R-04
+CH-286,Madhapur,2026-12-06,Dairy & Breakfast,Delivered,19:07:00,19:08:47,19:09:34,19:10:12,19:12:25,R-21
+CH-287,Gachibowli,2026-12-05,Snacks & Drinks,Delivered,18:21:00,18:22:28,18:27:33,18:28:37,18:31:10,R-19
+CH-288,Kukatpally,2026-12-05,Dairy & Breakfast,Delivered,18:19:00,18:20:03,18:20:52,18:25:37,18:27:25,R-09
+CH-289,Bandlaguda,2026-12-05,Personal Care,Delivered,13:41:00,13:47:23,13:48:02,13:48:27,13:51:23,R-19
+CH-290,Madhapur,2026-12-06,Personal Care,Delivered,09:56:00,09:57:48,09:58:19,09:59:10,10:01:58,R-13
+CH-291,Kukatpally,2026-12-02,Dairy & Breakfast,Delivered,10:41:00,10:42:28,10:43:03,10:44:11,10:46:21,R-15
+CH-292,Bandlaguda,2026-12-02,Snacks & Drinks,Delivered,12:19:00,12:24:28,12:24:59,12:25:34,12:27:50,R-22
+CH-293,Gachibowli,2026-12-01,Fruits & Veg,Delivered,10:01:00,10:02:24,10:03:23,10:03:49,10:06:45,R-01
+CH-294,Gachibowli,2026-12-02,Fruits & Veg,Delivered,14:31:00,14:32:54,14:33:27,14:33:56,14:35:54,R-16
+CH-295,Madhapur,2026-12-03,Grocery Staples,Delivered,12:47:00,12:48:31,12:49:18,12:50:09,12:52:52,R-09
+CH-296,Kukatpally,2026-12-02,Dairy & Breakfast,Delivered,18:41:00,18:42:10,18:42:46,18:50:05,18:51:53,R-05
+CH-297,Bandlaguda,2026-12-01,Snacks & Drinks,Delivered,19:40:00,19:41:28,19:42:16,19:43:10,19:45:26,R-13
+CH-298,Bandlaguda,2026-12-03,Fruits & Veg,Delivered,13:38:00,13:45:34,13:46:23,13:47:30,13:50:17,R-16
+CH-299,Banjara Hills,2026-12-01,Personal Care,Delivered,14:29:00,14:30:23,14:31:00,14:31:30,14:34:10,R-16
+CH-300,Bandlaguda,2026-12-03,Dairy & Breakfast,Delivered,19:52:00,19:53:43,19:54:43,19:55:09,19:57:01,R-18
+CH-301,Kondapur,2026-12-03,Fruits & Veg,Delivered,21:23:00,21:24:12,21:24:47,21:25:54,21:28:14,R-11
+CH-302,Madhapur,2026-12-02,Grocery Staples,Delivered,15:37:00,15:38:43,15:39:24,15:40:02,15:42:05,R-04
+CH-303,Kukatpally,2026-12-06,Personal Care,Delivered,14:47:00,14:48:10,14:48:48,14:49:47,14:52:09,R-04
+CH-304,Kondapur,2026-12-05,Dairy & Breakfast,Cancelled,20:41:00,,,,,
+CH-305,Gachibowli,2026-12-04,Snacks & Drinks,Delivered,21:40:00,21:41:46,21:42:23,21:43:05,21:45:10,R-12
+CH-306,Kukatpally,2026-12-06,Grocery Staples,Delivered,20:26:00,20:27:53,20:28:45,20:34:12,20:36:33,R-02
+CH-307,Kukatpally,2026-12-06,Fruits & Veg,Delivered,15:48:00,15:49:25,15:50:20,15:50:44,15:53:23,R-14
+CH-308,Kukatpally,2026-12-01,Fruits & Veg,Delivered,19:14:00,19:15:34,19:16:21,19:22:01,19:24:17,R-13
+CH-309,Kukatpally,2026-12-04,Personal Care,Delivered,12:27:00,12:28:44,12:29:36,12:30:10,12:32:59,R-16
+CH-310,Kukatpally,2026-12-06,Snacks & Drinks,Delivered,14:13:00,14:14:14,14:14:56,14:16:02,14:17:53,R-06
+CH-311,Kondapur,2026-12-06,Grocery Staples,Delivered,20:44:00,20:45:46,20:46:18,20:46:47,20:49:14,R-21
+CH-312,Bandlaguda,2026-12-03,Fruits & Veg,Delivered,20:10:00,20:11:06,20:11:51,20:12:38,20:14:53,R-21
+CH-313,Kondapur,2026-12-03,Dairy & Breakfast,Delivered,19:59:00,20:00:18,20:01:17,20:02:28,20:04:30,R-06
+CH-314,Kondapur,2026-12-02,Grocery Staples,Delivered,18:06:00,18:07:18,18:08:08,18:08:53,18:11:51,R-01
+CH-315,Gachibowli,2026-12-03,Dairy & Breakfast,Delivered,15:58:00,15:59:04,16:04:21,16:04:53,16:07:00,R-14
+CH-316,Madhapur,2026-12-02,Dairy & Breakfast,Delivered,13:44:00,13:45:45,13:46:39,13:47:33,13:50:03,R-22
+CH-317,Banjara Hills,2026-12-04,Snacks & Drinks,Delivered,19:21:00,19:22:42,19:23:25,19:24:33,19:31:26,R-09
+CH-318,Banjara Hills,2026-12-05,Personal Care,Delivered,13:26:00,13:27:08,13:27:45,13:28:44,13:31:00,R-14
+CH-319,Gachibowli,2026-12-05,Dairy & Breakfast,Delivered,14:24:00,14:25:49,14:26:41,14:27:39,14:30:22,R-15
+CH-320,Madhapur,2026-12-06,Dairy & Breakfast,Delivered,14:19:00,14:20:13,14:21:07,14:21:50,14:24:07,R-15
+CH-321,Gachibowli,2026-12-01,Personal Care,Delivered,20:27:00,20:28:25,20:29:14,20:29:55,20:32:14,R-17
+CH-322,Kukatpally,2026-12-06,Dairy & Breakfast,Delivered,14:33:00,14:34:27,14:35:19,14:35:50,14:38:45,R-22
+CH-323,Kukatpally,2026-12-01,Fruits & Veg,Delivered,18:49:00,18:50:01,18:50:41,18:57:07,18:59:54,R-02
+CH-324,Bandlaguda,2026-12-03,Snacks & Drinks,Delivered,19:46:00,19:47:32,19:48:03,19:48:54,19:51:46,R-03
+CH-325,Madhapur,2026-12-01,Personal Care,Delivered,09:20:00,09:21:15,09:21:54,09:22:50,09:25:16,R-01
+CH-326,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,21:17:00,21:18:44,21:19:29,21:20:04,21:22:30,R-09
+CH-327,Kukatpally,2026-12-06,Dairy & Breakfast,Delivered,19:44:00,19:45:17,19:46:15,19:51:13,19:53:23,R-06
+CH-328,Madhapur,2026-12-03,Fruits & Veg,Delivered,15:00:00,15:01:15,15:02:01,15:02:32,15:04:21,R-06
+CH-329,Gachibowli,2026-12-05,Fruits & Veg,Delivered,13:31:00,13:32:34,13:33:06,13:33:36,13:35:47,R-22
+CH-330,Kukatpally,2026-12-05,Grocery Staples,Delivered,21:39:00,21:40:37,21:41:24,21:46:59,21:49:14,R-06
+CH-331,Bandlaguda,2026-12-06,Grocery Staples,Delivered,12:57:00,13:03:36,13:04:35,13:05:30,13:08:22,R-12
+CH-332,Banjara Hills,2026-12-06,Grocery Staples,Delivered,18:01:00,18:02:52,18:03:30,18:04:24,18:11:46,R-11
+CH-333,Madhapur,2026-12-03,Fruits & Veg,Delivered,09:17:00,09:18:32,09:19:19,09:20:02,09:22:14,R-18
+CH-334,Kukatpally,2026-12-03,Grocery Staples,Delivered,10:31:00,10:32:14,10:32:47,10:33:18,10:35:44,R-11
+CH-335,Kondapur,2026-12-02,Personal Care,Delivered,12:39:00,12:40:13,12:40:57,12:41:52,12:44:19,R-01
+CH-336,Kukatpally,2026-12-01,Fruits & Veg,Delivered,19:52:00,19:53:14,19:54:12,20:02:09,20:04:50,R-06
+CH-337,Kukatpally,2026-12-04,Fruits & Veg,Delivered,14:17:00,14:18:28,14:19:27,14:20:23,14:22:13,R-06
+CH-338,Bandlaguda,2026-12-05,Fruits & Veg,Delivered,14:14:00,14:20:30,14:21:01,14:22:00,14:24:49,R-03
+CH-339,Banjara Hills,2026-12-03,Dairy & Breakfast,Delivered,16:50:00,16:51:36,16:52:34,16:53:45,16:56:33,R-20
+CH-340,Bandlaguda,2026-12-01,Personal Care,Delivered,15:15:00,15:16:21,15:16:55,15:17:42,15:19:56,R-11
+CH-341,Kukatpally,2026-12-01,Snacks & Drinks,Delivered,09:58:00,09:59:53,10:00:51,10:01:39,10:04:12,R-06
+CH-342,Banjara Hills,2026-12-01,Dairy & Breakfast,Delivered,13:07:00,13:08:04,13:08:59,13:09:59,13:12:31,R-12
+CH-343,Bandlaguda,2026-12-04,Snacks & Drinks,Delivered,20:55:00,20:56:23,20:57:06,20:57:40,20:59:47,R-21
+CH-344,Gachibowli,2026-12-05,Personal Care,Delivered,14:58:00,14:59:14,14:59:49,15:00:23,15:02:32,R-11
+CH-345,Kukatpally,2026-12-06,Fruits & Veg,Delivered,16:45:00,16:46:34,16:47:20,16:48:19,16:50:37,R-03
+CH-346,Kondapur,2026-12-04,Fruits & Veg,Delivered,20:43:00,20:44:32,20:45:15,20:46:02,20:47:57,R-16
+CH-347,Bandlaguda,2026-12-03,Snacks & Drinks,Delivered,13:06:00,13:11:14,13:11:49,13:12:48,13:15:21,R-15
+CH-348,Kondapur,2026-12-05,Grocery Staples,Delivered,12:16:00,12:17:49,12:18:48,12:19:55,12:22:41,R-11
+CH-349,Kukatpally,2026-12-04,Personal Care,Delivered,19:01:00,19:02:02,19:03:01,19:10:30,19:13:22,R-21
+CH-350,Kondapur,2026-12-06,Dairy & Breakfast,Delivered,12:17:00,12:18:23,12:19:23,12:20:02,12:22:06,R-09
+CH-351,Kukatpally,2026-12-01,Dairy & Breakfast,Delivered,14:48:00,14:49:00,14:49:59,14:50:57,14:53:31,R-04
+CH-352,Kondapur,2026-12-02,Personal Care,Delivered,13:44:00,13:45:16,13:45:56,13:46:39,13:48:41,R-21
+CH-353,Kondapur,2026-12-02,Personal Care,Delivered,21:40:00,21:41:09,21:42:07,21:43:16,21:45:39,R-10
+CH-354,Banjara Hills,2026-12-01,Snacks & Drinks,Delivered,10:11:00,10:12:08,10:12:43,10:13:31,10:16:01,R-02
+CH-355,Bandlaguda,2026-12-04,Dairy & Breakfast,Delivered,09:48:00,09:49:09,09:49:56,09:50:56,09:53:09,R-01
+CH-356,Banjara Hills,2026-12-03,Snacks & Drinks,Delivered,14:28:00,14:29:42,14:30:21,14:30:57,14:33:00,R-21
+CH-357,Kondapur,2026-12-01,Personal Care,Delivered,18:32:00,18:33:05,18:33:48,18:34:55,18:37:53,R-10
+CH-358,Madhapur,2026-12-01,Dairy & Breakfast,Delivered,21:28:00,21:29:35,21:30:17,21:31:00,21:33:09,R-17
+CH-359,Banjara Hills,2026-12-01,Grocery Staples,Delivered,20:30:00,20:31:14,20:32:08,20:32:45,20:41:25,R-13
+CH-360,Madhapur,2026-12-02,Grocery Staples,Delivered,14:26:00,14:27:38,14:28:14,14:28:50,14:31:35,R-04
+CH-361,Bandlaguda,2026-12-01,Snacks & Drinks,Delivered,18:59:00,19:00:18,19:01:07,19:01:52,19:03:52,R-08
+CH-362,Kondapur,2026-12-03,Fruits & Veg,Delivered,10:22:00,10:23:45,10:24:38,10:25:37,10:28:19,R-22
+CH-363,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,16:18:00,16:19:11,16:19:41,16:20:31,16:23:03,R-09
+CH-364,Kondapur,2026-12-05,Dairy & Breakfast,Delivered,18:18:00,18:19:21,18:20:10,18:20:45,18:22:33,R-01
+CH-365,Madhapur,2026-12-01,Grocery Staples,Delivered,12:06:00,12:07:40,12:08:13,12:08:42,12:11:30,R-05
+CH-366,Gachibowli,2026-12-01,Snacks & Drinks,Delivered,20:47:00,20:48:53,20:49:52,20:50:27,20:52:26,R-13
+CH-367,Gachibowli,2026-12-06,Dairy & Breakfast,Delivered,21:50:00,21:51:30,21:52:14,21:53:08,21:55:50,R-18
+CH-368,Madhapur,2026-12-06,Grocery Staples,Delivered,20:57:00,20:58:13,20:58:52,20:59:17,21:02:06,R-22
+CH-369,Banjara Hills,2026-12-04,Snacks & Drinks,Delivered,12:22:00,12:23:07,12:23:47,12:24:24,12:26:40,R-22
+CH-370,Bandlaguda,2026-12-02,Grocery Staples,Delivered,15:17:00,15:18:14,15:19:01,15:19:26,15:22:08,R-19
+CH-371,Kondapur,2026-12-06,Snacks & Drinks,Delivered,19:04:00,19:05:35,19:06:18,19:07:20,19:10:12,R-10
+CH-372,Bandlaguda,2026-12-02,Snacks & Drinks,Delivered,13:12:00,13:16:57,13:17:49,13:18:48,13:20:54,R-10
+CH-373,Madhapur,2026-12-03,Grocery Staples,Delivered,13:59:00,14:00:35,14:01:10,14:02:19,14:04:16,R-03
+CH-374,Gachibowli,2026-12-02,Dairy & Breakfast,Cancelled,14:31:00,,,,,
+CH-375,Kondapur,2026-12-03,Fruits & Veg,Delivered,19:24:00,19:25:42,19:26:34,19:27:36,19:30:02,R-14
+CH-376,Banjara Hills,2026-12-03,Snacks & Drinks,Delivered,10:50:00,10:51:47,10:52:23,10:53:18,10:55:36,R-07
+CH-377,Kukatpally,2026-12-04,Snacks & Drinks,Cancelled,18:19:00,,,,,
+CH-378,Banjara Hills,2026-12-01,Grocery Staples,Delivered,12:42:00,12:43:43,12:44:27,12:45:14,12:47:09,R-05
+CH-379,Gachibowli,2026-12-03,Grocery Staples,Delivered,19:25:00,19:26:08,19:32:48,19:33:14,19:36:06,R-17
+CH-380,Kukatpally,2026-12-05,Personal Care,Delivered,21:36:00,21:37:05,21:37:51,21:45:22,21:47:28,R-19
+CH-381,Kukatpally,2026-12-06,Personal Care,Delivered,18:59:00,19:00:41,19:01:20,19:07:09,19:09:27,R-11
+CH-382,Banjara Hills,2026-12-02,Dairy & Breakfast,Delivered,12:52:00,12:53:04,12:53:55,12:54:34,12:57:12,R-13
+CH-383,Gachibowli,2026-12-03,Personal Care,Delivered,13:37:00,13:38:41,13:39:36,13:40:25,13:42:19,R-18
+CH-384,Madhapur,2026-12-06,Personal Care,Delivered,21:25:00,21:26:26,21:27:16,21:27:46,21:30:07,R-20
+CH-385,Gachibowli,2026-12-04,Snacks & Drinks,Delivered,12:52:00,12:53:32,12:54:08,12:55:19,12:57:32,R-21
+CH-386,Bandlaguda,2026-12-04,Dairy & Breakfast,Delivered,09:59:00,10:00:53,10:01:29,10:02:05,10:04:52,R-05
+CH-387,Bandlaguda,2026-12-02,Fruits & Veg,Delivered,12:53:00,13:00:42,13:01:18,13:02:23,13:04:19,R-07
+CH-388,Kukatpally,2026-12-05,Personal Care,Delivered,19:27:00,19:28:20,19:29:14,19:35:41,19:38:21,R-10
+CH-389,Kondapur,2026-12-05,Personal Care,Delivered,20:57:00,20:58:42,20:59:19,20:59:55,21:01:57,R-14
+CH-390,Kondapur,2026-12-02,Fruits & Veg,Delivered,20:39:00,20:40:39,20:41:10,20:41:41,20:44:13,R-18
+CH-391,Madhapur,2026-12-05,Snacks & Drinks,Delivered,13:23:00,13:24:16,13:24:49,13:25:14,13:27:57,R-15
+CH-392,Bandlaguda,2026-12-04,Personal Care,Delivered,14:15:00,14:21:09,14:22:05,14:22:32,14:24:22,R-02
+CH-393,Gachibowli,2026-12-01,Fruits & Veg,Delivered,19:50:00,19:51:29,19:57:53,19:58:56,20:01:13,R-12
+CH-394,Gachibowli,2026-12-06,Fruits & Veg,Delivered,13:26:00,13:27:29,13:28:03,13:28:33,13:30:23,R-18
+CH-395,Bandlaguda,2026-12-02,Dairy & Breakfast,Delivered,19:31:00,19:32:30,19:33:10,19:34:01,19:35:50,R-19
+CH-396,Banjara Hills,2026-12-01,Fruits & Veg,Delivered,13:31:00,13:32:47,13:33:24,13:34:29,13:36:28,R-20
+CH-397,Kondapur,2026-12-04,Dairy & Breakfast,Cancelled,16:49:00,,,,,
+CH-398,Madhapur,2026-12-06,Personal Care,Delivered,19:53:00,19:54:21,19:55:17,19:56:24,19:58:26,R-15
+CH-399,Kukatpally,2026-12-05,Snacks & Drinks,Delivered,20:54:00,20:55:00,20:55:46,21:03:07,21:05:06,R-07
+CH-400,Kondapur,2026-12-03,Snacks & Drinks,Delivered,16:03:00,16:04:28,16:05:04,16:06:13,16:08:10,R-04
+CH-401,Kukatpally,2026-12-02,Snacks & Drinks,Delivered,15:28:00,15:29:10,15:29:51,15:30:17,15:32:22,R-07
+CH-402,Bandlaguda,2026-12-01,Snacks & Drinks,Delivered,09:08:00,09:09:46,09:10:43,09:11:44,09:13:53,R-10
+CH-403,Madhapur,2026-12-01,Grocery Staples,Delivered,13:12:00,13:13:51,13:14:23,13:15:24,13:18:22,R-11
+CH-404,Madhapur,2026-12-01,Fruits & Veg,Delivered,16:19:00,16:20:25,16:21:05,16:22:03,16:24:32,R-02
+CH-405,Madhapur,2026-12-03,Snacks & Drinks,Delivered,13:10:00,13:11:08,13:12:05,13:13:06,13:15:38,R-09
+CH-406,Madhapur,2026-12-02,Grocery Staples,Delivered,16:47:00,16:48:41,16:49:27,16:50:19,16:53:18,R-14
+CH-407,Kukatpally,2026-12-06,Personal Care,Delivered,18:34:00,18:35:48,18:36:34,18:44:16,18:47:11,R-06
+CH-408,Gachibowli,2026-12-05,Personal Care,Delivered,18:18:00,18:19:43,18:25:31,18:26:32,18:29:28,R-10
+CH-409,Kondapur,2026-12-06,Dairy & Breakfast,Delivered,13:06:00,13:07:26,13:08:08,13:08:45,13:11:26,R-13
+CH-410,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,19:28:00,19:29:38,19:30:12,19:36:17,19:38:50,R-09
+CH-411,Bandlaguda,2026-12-05,Dairy & Breakfast,Delivered,16:22:00,16:23:44,16:24:42,16:25:17,16:27:16,R-14
+CH-412,Banjara Hills,2026-12-06,Snacks & Drinks,Delivered,12:34:00,12:35:19,12:36:05,12:36:52,12:39:38,R-08
+CH-413,Banjara Hills,2026-12-06,Grocery Staples,Delivered,13:52:00,13:53:38,13:54:19,13:55:25,13:57:35,R-04
+CH-414,Kondapur,2026-12-05,Snacks & Drinks,Delivered,14:58:00,14:59:41,15:00:15,15:01:26,15:03:50,R-15
+CH-415,Banjara Hills,2026-12-04,Grocery Staples,Delivered,14:55:00,14:56:39,14:57:18,14:58:16,15:00:16,R-12
+CH-416,Bandlaguda,2026-12-05,Grocery Staples,Delivered,12:28:00,12:33:28,12:34:24,12:34:51,12:36:48,R-02
+CH-417,Kondapur,2026-12-06,Personal Care,Delivered,18:46:00,18:47:47,18:48:20,18:49:07,18:51:34,R-10
+CH-418,Kukatpally,2026-12-06,Grocery Staples,Cancelled,14:48:00,,,,,
+CH-419,Madhapur,2026-12-05,Personal Care,Delivered,14:30:00,14:31:40,14:32:27,14:33:26,14:35:22,R-03
+CH-420,Gachibowli,2026-12-04,Fruits & Veg,Delivered,19:38:00,19:39:05,19:43:50,19:44:19,19:46:16,R-15
+CH-421,Madhapur,2026-12-03,Grocery Staples,Delivered,16:41:00,16:42:21,16:42:52,16:44:03,16:46:22,R-07
+CH-422,Kondapur,2026-12-01,Snacks & Drinks,Delivered,13:52:00,13:53:24,13:53:59,13:54:32,13:57:24,R-08
+CH-423,Kondapur,2026-12-01,Snacks & Drinks,Delivered,19:33:00,19:34:50,19:35:44,19:36:09,19:38:15,R-15
+CH-424,Banjara Hills,2026-12-02,Grocery Staples,Delivered,12:55:00,12:56:17,12:57:01,12:57:35,12:59:58,R-08
+CH-425,Madhapur,2026-12-04,Dairy & Breakfast,Cancelled,10:59:00,,,,,
+CH-426,Kondapur,2026-12-03,Snacks & Drinks,Delivered,09:31:00,09:32:23,09:33:08,09:33:50,09:36:31,R-02
+CH-427,Gachibowli,2026-12-05,Grocery Staples,Delivered,16:01:00,16:02:22,16:07:22,16:07:51,16:09:42,R-10
+CH-428,Banjara Hills,2026-12-04,Personal Care,Delivered,15:48:00,15:49:39,15:50:22,15:51:15,15:53:11,R-12
+CH-429,Madhapur,2026-12-01,Grocery Staples,Delivered,21:45:00,21:46:18,21:46:53,21:47:36,21:49:35,R-10
+CH-430,Kondapur,2026-12-04,Grocery Staples,Delivered,21:29:00,21:30:11,21:30:42,21:31:33,21:33:56,R-18
+CH-431,Kondapur,2026-12-02,Fruits & Veg,Delivered,13:33:00,13:34:27,13:35:18,13:35:52,13:38:43,R-20
+CH-432,Gachibowli,2026-12-06,Grocery Staples,Delivered,12:24:00,12:25:45,12:26:44,12:27:19,12:29:58,R-17
+CH-433,Gachibowli,2026-12-03,Snacks & Drinks,Delivered,13:10:00,13:11:08,13:11:56,13:13:08,13:15:09,R-14
+CH-434,Gachibowli,2026-12-01,Snacks & Drinks,Delivered,12:12:00,12:13:05,12:13:55,12:14:34,12:16:47,R-13
+CH-435,Banjara Hills,2026-12-02,Dairy & Breakfast,Delivered,16:01:00,16:02:04,16:02:59,16:03:56,16:06:32,R-12
+CH-436,Madhapur,2026-12-03,Fruits & Veg,Delivered,15:15:00,15:16:51,15:17:25,15:17:49,15:20:13,R-10
+CH-437,Kondapur,2026-12-03,Fruits & Veg,Delivered,12:09:00,12:10:51,12:11:45,12:12:44,12:14:55,R-06
+CH-438,Gachibowli,2026-12-05,Dairy & Breakfast,Delivered,12:03:00,12:04:50,12:05:28,12:05:55,12:08:00,R-09
+CH-439,Kondapur,2026-12-04,Fruits & Veg,Delivered,14:26:00,14:27:37,14:28:12,14:29:12,14:31:27,R-02
+CH-440,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,16:17:00,16:18:05,16:18:45,16:19:32,16:21:47,R-08
+CH-441,Gachibowli,2026-12-03,Fruits & Veg,Delivered,21:22:00,21:23:08,21:23:59,21:24:30,21:27:10,R-09
+CH-442,Bandlaguda,2026-12-02,Snacks & Drinks,Delivered,19:34:00,19:35:52,19:36:51,19:37:58,19:39:55,R-19
+CH-443,Madhapur,2026-12-06,Grocery Staples,Delivered,15:30:00,15:31:30,15:32:08,15:32:35,15:34:35,R-11
+CH-444,Kondapur,2026-12-03,Snacks & Drinks,Delivered,14:29:00,14:30:04,14:30:53,14:31:25,14:34:06,R-08
+CH-445,Bandlaguda,2026-12-02,Fruits & Veg,Delivered,15:53:00,15:54:54,15:55:49,15:56:17,15:58:06,R-02
+CH-446,Gachibowli,2026-12-02,Personal Care,Delivered,13:08:00,13:09:34,13:10:15,13:11:02,13:13:24,R-09
+CH-447,Kukatpally,2026-12-05,Fruits & Veg,Delivered,21:30:00,21:31:17,21:32:02,21:39:08,21:41:56,R-09
+CH-448,Madhapur,2026-12-03,Fruits & Veg,Delivered,19:59:00,20:00:31,20:01:22,20:01:57,20:04:25,R-20
+CH-449,Banjara Hills,2026-12-04,Personal Care,Delivered,19:29:00,19:30:16,19:30:59,19:32:10,19:38:58,R-15
+CH-450,Gachibowli,2026-12-04,Dairy & Breakfast,Cancelled,16:39:00,,,,,
+CH-451,Kukatpally,2026-12-03,Personal Care,Delivered,12:27:00,12:28:01,12:28:42,12:29:34,12:32:21,R-10
+CH-452,Gachibowli,2026-12-06,Fruits & Veg,Delivered,19:52:00,19:53:50,20:00:00,20:00:27,20:02:54,R-08
+CH-453,Bandlaguda,2026-12-01,Fruits & Veg,Delivered,21:11:00,21:12:33,21:13:08,21:14:16,21:16:13,R-04
+CH-454,Bandlaguda,2026-12-03,Grocery Staples,Delivered,13:29:00,13:34:06,13:35:04,13:35:57,13:38:38,R-18
+CH-455,Madhapur,2026-12-01,Snacks & Drinks,Delivered,18:57:00,18:58:52,18:59:26,19:00:26,19:02:52,R-16
+CH-456,Kukatpally,2026-12-03,Personal Care,Delivered,12:30:00,12:31:28,12:32:27,12:33:26,12:35:59,R-05
+CH-457,Kukatpally,2026-12-04,Grocery Staples,Delivered,15:24:00,15:25:33,15:26:27,15:27:23,15:29:36,R-22
+CH-458,Kondapur,2026-12-04,Snacks & Drinks,Delivered,19:42:00,19:43:51,19:44:24,19:44:49,19:47:46,R-17
+CH-459,Banjara Hills,2026-12-04,Snacks & Drinks,Delivered,19:33:00,19:34:06,19:34:52,19:35:50,19:42:20,R-05
+CH-460,Kukatpally,2026-12-01,Dairy & Breakfast,Delivered,15:16:00,15:17:53,15:18:28,15:19:25,15:22:21,R-09
+CH-461,Kukatpally,2026-12-03,Personal Care,Delivered,21:54:00,21:55:16,21:56:03,22:03:34,22:05:46,R-07
+CH-462,Madhapur,2026-12-06,Dairy & Breakfast,Delivered,13:49:00,13:50:36,13:51:35,13:52:07,13:54:32,R-07
+CH-463,Kondapur,2026-12-04,Grocery Staples,Delivered,19:44:00,19:45:50,19:46:34,19:47:22,19:49:27,R-20
+CH-464,Gachibowli,2026-12-02,Fruits & Veg,Delivered,12:46:00,12:47:07,12:47:38,12:48:45,12:51:32,R-12
+CH-465,Bandlaguda,2026-12-05,Snacks & Drinks,Delivered,13:16:00,13:20:52,13:21:41,13:22:48,13:25:04,R-18
+CH-466,Banjara Hills,2026-12-03,Dairy & Breakfast,Delivered,16:27:00,16:28:09,16:29:03,16:30:08,16:32:46,R-09
+CH-467,Madhapur,2026-12-01,Grocery Staples,Delivered,12:57:00,12:58:10,12:58:56,12:59:57,13:02:43,R-04
+CH-468,Kukatpally,2026-12-02,Fruits & Veg,Delivered,13:15:00,13:16:34,13:17:08,13:18:16,13:20:32,R-10
+CH-469,Kukatpally,2026-12-01,Grocery Staples,Delivered,19:21:00,19:22:13,19:22:48,19:28:46,19:31:08,R-16
+CH-470,Banjara Hills,2026-12-06,Grocery Staples,Delivered,19:37:00,19:38:48,19:39:23,19:40:22,19:47:54,R-22
+CH-471,Kukatpally,2026-12-05,Dairy & Breakfast,Delivered,21:26:00,21:27:02,21:27:47,21:33:19,21:35:17,R-19
+CH-472,Bandlaguda,2026-12-04,Snacks & Drinks,Delivered,13:41:00,13:46:45,13:47:39,13:48:34,13:51:21,R-19
+CH-473,Madhapur,2026-12-05,Dairy & Breakfast,Delivered,20:03:00,20:04:05,20:04:40,20:05:30,20:08:29,R-10
+CH-474,Banjara Hills,2026-12-06,Personal Care,Cancelled,13:42:00,,,,,
+CH-475,Kukatpally,2026-12-05,Grocery Staples,Delivered,12:22:00,12:23:42,12:24:33,12:25:30,12:28:21,R-01
+CH-476,Gachibowli,2026-12-01,Dairy & Breakfast,Delivered,20:36:00,20:37:35,20:38:13,20:39:12,20:42:03,R-21
+CH-477,Kondapur,2026-12-04,Snacks & Drinks,Delivered,14:21:00,14:22:44,14:23:23,14:23:49,14:25:50,R-11
+CH-478,Kukatpally,2026-12-05,Snacks & Drinks,Delivered,20:26:00,20:27:38,20:28:12,20:33:25,20:35:30,R-16
+CH-479,Kukatpally,2026-12-02,Snacks & Drinks,Delivered,13:02:00,13:03:32,13:04:24,13:05:16,13:07:35,R-05
+CH-480,Madhapur,2026-12-06,Fruits & Veg,Delivered,20:40:00,20:41:49,20:42:23,20:43:14,20:45:48,R-19
+CH-481,Banjara Hills,2026-12-04,Fruits & Veg,Delivered,13:36:00,13:37:15,13:37:49,13:38:56,13:40:47,R-03
+CH-482,Bandlaguda,2026-12-01,Snacks & Drinks,Delivered,09:05:00,09:06:03,09:06:52,09:07:43,09:10:10,R-11
+CH-483,Kukatpally,2026-12-06,Fruits & Veg,Cancelled,20:23:00,,,,,
+CH-484,Kukatpally,2026-12-03,Personal Care,Delivered,19:25:00,19:26:35,19:27:15,19:33:36,19:36:13,R-15
+CH-485,Gachibowli,2026-12-02,Grocery Staples,Delivered,19:15:00,19:16:29,19:23:21,19:24:18,19:26:22,R-21
+CH-486,Madhapur,2026-12-03,Snacks & Drinks,Delivered,21:30:00,21:31:43,21:32:20,21:32:54,21:35:07,R-16
+CH-487,Madhapur,2026-12-02,Fruits & Veg,Delivered,13:05:00,13:06:19,13:06:54,13:07:23,13:09:58,R-09
+CH-488,Kondapur,2026-12-04,Personal Care,Delivered,13:06:00,13:07:35,13:08:15,13:09:02,13:11:17,R-02
+CH-489,Banjara Hills,2026-12-06,Grocery Staples,Cancelled,13:52:00,,,,,
+CH-490,Kondapur,2026-12-02,Fruits & Veg,Delivered,15:26:00,15:27:00,15:27:34,15:28:01,15:29:59,R-22
+CH-491,Kondapur,2026-12-03,Grocery Staples,Delivered,12:54:00,12:55:04,12:55:41,12:56:40,12:58:48,R-15
+CH-492,Gachibowli,2026-12-02,Snacks & Drinks,Delivered,13:54:00,13:55:49,13:56:34,13:57:29,14:00:25,R-05
+CH-493,Bandlaguda,2026-12-03,Personal Care,Delivered,18:53:00,18:54:09,18:54:43,18:55:39,18:57:31,R-21
+CH-494,Gachibowli,2026-12-04,Personal Care,Delivered,21:44:00,21:45:33,21:46:25,21:46:50,21:49:10,R-13
+CH-495,Kukatpally,2026-12-01,Grocery Staples,Delivered,09:13:00,09:14:38,09:15:30,09:16:39,09:18:35,R-21
+CH-496,Madhapur,2026-12-01,Grocery Staples,Delivered,12:07:00,12:08:36,12:09:09,12:09:37,12:11:26,R-14
+CH-497,Kondapur,2026-12-02,Fruits & Veg,Delivered,18:11:00,18:12:41,18:13:20,18:14:29,18:16:29,R-08
+CH-997,Bandlaguda,2026-12-04,Fruits & Veg,Delivered,13:05:00,,13:10:00,13:11:00,13:15:00,R-02
+CH-998,Kukatpally,2026-12-04,Dairy & Breakfast,Delivered,19:30:00,19:32:00,19:33:00,,19:41:00,R-11
+CH-999,Madhapur,2026-12-05,Snacks & Drinks,Delivered,10:15:00,10:10:00,10:12:00,10:13:00,10:16:00,R-05
