@@ -146,7 +146,8 @@ st.markdown(
     .page-sub {
         font-size: 0.82rem;
         color: #525B68;
-        margin: 0.15rem 0 0 0;
+        margin: 0.2rem 0 0.65rem 0;
+        line-height: 1.4;
     }
 
     /* Compact hairline-divided KPI ledger strip */
